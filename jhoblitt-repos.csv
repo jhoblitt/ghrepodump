@@ -1,0 +1,114 @@
+title,first_commit_date,description,url
+02ceph,2025-07-10,killercoda experiment for Rook,https://github.com/jhoblitt/02ceph
+arborist,2023-05-01,Prune orphaned branches from a forest of repos.,https://github.com/jhoblitt/arborist
+arborist-action,2023-06-02,Prune orphaned branches from a forest of repos.,https://github.com/jhoblitt/arborist-action
+chart-releaser-test,2024-04-26,testing helm/chart-releaser-action gha,https://github.com/jhoblitt/chart-releaser-test
+cni-cnd-bookcover,2014-11-17,Continuous Non-Integration / Continuous Non-Deployment For Enterprise Software Development,https://github.com/jhoblitt/cni-cnd-bookcover
+DateTime-Calendar-Mayan,2003-04-03,"The Mayan Long Count, Haab, and Tzolkin calendars ",https://github.com/jhoblitt/DateTime-Calendar-Mayan
+DateTime-Format-Bork,2003-06-24,Bork! Bork! Bork!,https://github.com/jhoblitt/DateTime-Format-Bork
+DateTime-Format-DateParse,2013-12-28,Parses Date::Parse compatible formats,https://github.com/jhoblitt/DateTime-Format-DateParse
+DateTime-Format-Human,2004-10-17,"Format times in ""spoken language""",https://github.com/jhoblitt/DateTime-Format-Human
+DateTime-Format-ISO8601,2003-06-20,Parses ISO8601 formats  ,https://github.com/jhoblitt/DateTime-Format-ISO8601
+DateTime-HiRes,2003-09-04,Create DateTime objects with sub-second current time resolution,https://github.com/jhoblitt/DateTime-HiRes
+DateTime-TimeZone-Alias,2003-06-12,Create aliases for DateTime timezones,https://github.com/jhoblitt/DateTime-TimeZone-Alias
+deploy-eups-redirect,2017-07-24,terraform / kubernetes deployment for sw.lsstcorp.org,https://github.com/jhoblitt/deploy-eups-redirect
+dmdocs-graph,2015-02-24,Build a graphviz plot of lsst/dm documents in docushare,https://github.com/jhoblitt/dmdocs-graph
+docker-foreman,2019-07-30,experimental OCI image build for foreman,https://github.com/jhoblitt/docker-foreman
+docker-iperf,2020-02-01,OCI image build for iperf,https://github.com/jhoblitt/docker-iperf
+docker-smee,2019-07-27,A simple docker image with smee-client,https://github.com/jhoblitt/docker-smee
+docker-systemdr,2019-08-01,"OCI image build with ""systemdr""",https://github.com/jhoblitt/docker-systemdr
+emultating-pi-in-oci,2023-11-29,attempt to emulate an RPI in an OCI image,https://github.com/jhoblitt/emultating-pi-in-oci
+File-Mountpoint,2008-09-26,see if a directory is a mountpoint,https://github.com/jhoblitt/File-Mountpoint
+gh-webhooks,2015-12-07,list github webhooks,https://github.com/jhoblitt/gh-webhooks
+hoblitt.com,2016-11-15,tf / opentofu deployment of hoblitt.com on aws,https://github.com/jhoblitt/hoblitt.com
+HTTP-Range,2004-07-18,Handle multi-segment HTTP requests ,https://github.com/jhoblitt/HTTP-Range
+hyperctl,2014-05-30,A utility for enabling/disabling hyperthreading,https://github.com/jhoblitt/hyperctl
+issues,2015-12-07,list gh issues,https://github.com/jhoblitt/issues
+kafka-trial,2025-03-05,simple kafka load tester,https://github.com/jhoblitt/kafka-trial
+kubernetes-backup-test,2016-04-12,kubernetes cronjob test,https://github.com/jhoblitt/kubernetes-backup-test
+linky,2023-07-05,approximates a workload which generates lots of hardlinks suspected of triggering a Ceph MDS bug,https://github.com/jhoblitt/linky
+misc-rpm-specs,2012-10-16,Assorted RPM spec files that have tweaked/fixed for local site usage,https://github.com/jhoblitt/misc-rpm-specs
+nginx-rpmbuild,2016-05-13,"Modified nginx RPM spec to add ""nginx-sticky-module-ng"" module",https://github.com/jhoblitt/nginx-rpmbuild
+nsupdater53,2019-10-31,generates tf / opentofu to configure aws route53 with freeipa SRV records,https://github.com/jhoblitt/nsupdater53
+packer-docker-example,2015-11-06,example el6 build using packer,https://github.com/jhoblitt/packer-docker-example
+patch-o-sky-graph,2015-03-12,EPO patch-o-sky graphviz plot,https://github.com/jhoblitt/patch-o-sky-graph
+pgtune,2009-07-23,postgresql.conf tuning wizard ,https://github.com/jhoblitt/pgtune
+plot-puppet-pkg-releases,2014-11-21,Histogram of PuppetLabs' package releases for EL6,https://github.com/jhoblitt/plot-puppet-pkg-releases
+Pod-Tidy,2005-09-17,a reformatting Pod Processor,https://github.com/jhoblitt/Pod-Tidy
+podwatcher,2024-03-15,simple kubebuilder demo,https://github.com/jhoblitt/podwatcher
+puggen,2012-01-07,generate puppet user/group resources from system database,https://github.com/jhoblitt/puggen
+puppet-apache,2013-01-04,Ancient fork of puppetlabs / puppetlabs-apache with some tweaks (you probably don't want this),https://github.com/jhoblitt/puppet-apache
+puppet-autofsck,2012-11-05,Enable unattended fsck on boot,https://github.com/jhoblitt/puppet-autofsck
+puppet-awstats,2014-11-07,Manages the Awstats log processor package,https://github.com/jhoblitt/puppet-awstats
+puppet-bluejeans,2015-06-16,Manages the Blue Jeans Browser Plug-in,https://github.com/jhoblitt/puppet-bluejeans
+puppet-confinelibs,2015-04-26,Confine Puppet providers based on libs (Gems),https://github.com/jhoblitt/puppet-confinelibs
+puppet-display,2013-06-15,Puppet module which sets up Xvfb + x11vnc as remote display,https://github.com/jhoblitt/puppet-display
+puppet-flash,2015-07-05,Manages the Adobe flash plugin package,https://github.com/jhoblitt/puppet-flash
+puppet-futureparser-examples,2014-10-14,"experiments with the puppet ""future parser""",https://github.com/jhoblitt/puppet-futureparser-examples
+puppet-ganglia,2012-10-17,Manages ganglia gmond & gmetad daemons + web front end,https://github.com/jhoblitt/puppet-ganglia
+puppet-git_subtree,2012-11-05,Install the git-subtree script for versions of git < 1.7.11,https://github.com/jhoblitt/puppet-git_subtree
+puppet-google_talkplugin,2015-06-15,Manages the google-talkplugin package,https://github.com/jhoblitt/puppet-google_talkplugin
+puppet-gpfs,2012-12-12,Puppet module for the GPFS filesystem,https://github.com/jhoblitt/puppet-gpfs
+puppet-hyperctl,2014-12-02,Manages the hyperctl utility for enabling/disabling hyperthreading,https://github.com/jhoblitt/puppet-hyperctl
+puppet-ipmi,2013-08-29,manages the OpenIPMI package,https://github.com/jhoblitt/puppet-ipmi
+puppet-irqbalance,2013-09-06,Manages the irqbalance package,https://github.com/jhoblitt/puppet-irqbalance
+puppet-ixgbe,2014-04-02,Apply a few tuning parameters to the Linux ixgbe driver for Intel 10G NICs,https://github.com/jhoblitt/puppet-ixgbe
+puppet-ksm,2013-10-09,Manages Linux Kernel Samepage Merging (KSM),https://github.com/jhoblitt/puppet-ksm
+puppet-logwatch,2014-08-25,Manages the logwatch package,https://github.com/jhoblitt/puppet-logwatch
+puppet-mcelog,2013-10-14,Manages logging of CPU Machine Check Exception data (mcelog),https://github.com/jhoblitt/puppet-mcelog
+puppet-mdadm,2013-11-06,Manages the `mdadm` util for Linux software RAID arrays,https://github.com/jhoblitt/puppet-mdadm
+puppet-megaraid,2012-11-19,installs the LSI MegaRAID Storage Manager and MegaCLI RAID controller management software,https://github.com/jhoblitt/puppet-megaraid
+puppet-module_skel,2013-03-04,A simple skeleton/template for new puppet forge modules,https://github.com/jhoblitt/puppet-module_skel
+puppet-mono,2015-06-16,Manages the official mono packages,https://github.com/jhoblitt/puppet-mono
+puppet-mpich,2014-08-25,puppet module for installing mpich,https://github.com/jhoblitt/puppet-mpich
+puppet-multipath,2014-08-25,puppet module for managing multipath,https://github.com/jhoblitt/puppet-multipath
+puppet-nagios,2012-11-26,puppet nagios module,https://github.com/jhoblitt/puppet-nagios
+puppet-nsstools,2013-08-22,Manages NSS certificate databases,https://github.com/jhoblitt/puppet-nsstools
+puppet-nvidia,2015-07-13,puppet nvidia module,https://github.com/jhoblitt/puppet-nvidia
+puppet-oauth2_proxy,2015-08-06,manages the oauth2_proxy reverse proxy with oauth authentication,https://github.com/jhoblitt/puppet-oauth2_proxy
+puppet-pciutils,2014-10-20,Manages the pciutils package,https://github.com/jhoblitt/puppet-pciutils
+puppet-perfsonar,2014-01-25,puppet perfsonar module,https://github.com/jhoblitt/puppet-perfsonar
+puppet-perlbrew,2013-03-04,Manages perlbrew based Perl5 installations,https://github.com/jhoblitt/puppet-perlbrew
+puppet-policykit,2010-08-10,Manages the policykit package,https://github.com/jhoblitt/puppet-policykit
+puppet-port389,2014-01-16,Manages port 389 Directory Server,https://github.com/jhoblitt/puppet-port389
+puppet-postfix,2013-10-14,old / you probably don't want this,https://github.com/jhoblitt/puppet-postfix
+puppet-puppet,2013-07-11,Old / you don't want this,https://github.com/jhoblitt/puppet-puppet
+puppet-pureftpd,2012-08-03,Manages the pure-ftpd package with comprehensive configuration support',https://github.com/jhoblitt/puppet-pureftpd
+puppet-rhel,2014-03-21,puppet rhel / rhn module,https://github.com/jhoblitt/puppet-rhel
+puppet-rsnapshot-old,2013-01-01,forked from http://redmine.the.re/git/puppet-rsnapshot.git,https://github.com/jhoblitt/puppet-rsnapshot-old
+puppet-selenium,2013-10-01,Manages Selenium Server 2 - Standalone and Grid,https://github.com/jhoblitt/puppet-selenium
+puppet-sl,2014-03-21,puppet module for sl | scientific linux,https://github.com/jhoblitt/puppet-sl
+puppet-slack,2016-06-17,Manage slack desktop client,https://github.com/jhoblitt/puppet-slack
+puppet-smartd,2012-12-07,Manages the smartmontools package including the smartd daemon,https://github.com/jhoblitt/puppet-smartd
+puppet-ssh,2013-06-05,puppet ssh module,https://github.com/jhoblitt/puppet-ssh
+puppet-sudo,2014-08-29,puppet sudo module,https://github.com/jhoblitt/puppet-sudo
+puppet-sudoers_d,2013-12-12,old / you probably don't want this,https://github.com/jhoblitt/puppet-sudoers_d
+puppet-sun_java,2013-01-28,puppet java module,https://github.com/jhoblitt/puppet-sun_java
+puppet-sysstat,2013-03-04,manages the sysstat package,https://github.com/jhoblitt/puppet-sysstat
+puppet-template,2024-05-27,puppet module template | skel,https://github.com/jhoblitt/puppet-template
+puppet-tw_3dm2,2012-11-12,installs the 3ware 3dm2/tdm2 RAID controller management software,https://github.com/jhoblitt/puppet-tw_3dm2
+puppet-tzdata,2012-10-30,install the tz/zoneinfo/Olson database package,https://github.com/jhoblitt/puppet-tzdata
+puppet-udev,2013-09-19,Manages the udev package and device rules,https://github.com/jhoblitt/puppet-udev
+puppet-zeromq,2013-11-26,Manages the zeromq and czmq packages,https://github.com/jhoblitt/puppet-zeromq
+rhelsync,2013-06-04,Script for creating local YUM repos of RHN channels ,https://github.com/jhoblitt/rhelsync
+rkestatetron,2023-09-01,tool to update rke[1] x509 certs,https://github.com/jhoblitt/rkestatetron
+rook-block-be-gone,2023-01-12,Remove ceph block devices from a node based on rook configuration,https://github.com/jhoblitt/rook-block-be-gone
+rook-remover,2022-10-06,"For when Rook absolutely, positively, must be uninstalled.",https://github.com/jhoblitt/rook-remover
+rspec-nagios-formatter,2013-10-05,RSpec formatter for Nagios/Icinga plugins,https://github.com/jhoblitt/rspec-nagios-formatter
+sandbox-cvmfs,2015-12-14,vagrant deployment of CVMFS,https://github.com/jhoblitt/sandbox-cvmfs
+sandbox-desktop,2015-06-15,A simple Puppet sandbox for experimenting with configuring a Fedora 21+ desktop system.,https://github.com/jhoblitt/sandbox-desktop
+sandbox-lsyncd,2015-12-07,lsyncd testing sandbox,https://github.com/jhoblitt/sandbox-lsyncd
+sandbox-puppet,2014-08-26,vagrant deployment of puppet,https://github.com/jhoblitt/sandbox-puppet
+sandbox-puppet-mdadm,2014-05-21,Vagrant + Puppet sandbox example,https://github.com/jhoblitt/sandbox-puppet-mdadm
+sandbox-puppet-redis,2014-08-26,vagrant deployment of redis,https://github.com/jhoblitt/sandbox-puppet-redis
+sandbox-vagrant-docker,2015-04-24,Example of vagrant docker provider with w/ sshd running instead of the container.,https://github.com/jhoblitt/sandbox-vagrant-docker
+slurm-nebula,2016-04-21,Slurm on Nebula | openstack,https://github.com/jhoblitt/slurm-nebula
+tally,2023-05-02,"run Supermicro's ""SUM"" utility in parallel",https://github.com/jhoblitt/tally
+Time-Human,2004-10-11,"Convert localtime() format to ""speaking clock"" time ",https://github.com/jhoblitt/Time-Human
+twitter-badge-widget,2013-03-08,minor fork of twitter-badge-widget to fix HTTPS compatiblity,https://github.com/jhoblitt/twitter-badge-widget
+vagrant-openstack-example,2015-11-06,vagrant openstack example,https://github.com/jhoblitt/vagrant-openstack-example
+vim-puppet,2009-06-30,vim syntax files for the puppet DSL,https://github.com/jhoblitt/vim-puppet
+yokogeek,2011-08-14,Yoko theme modified to better handle wide pre tag content,https://github.com/jhoblitt/yokogeek
+yum-repo-skel,2011-08-19,A very simple skeleton layout for maintaining your own local yum repo,https://github.com/jhoblitt/yum-repo-skel
+yum2yaml,2022-11-08,convert yum.repo.d files into puppet hiera configuration,https://github.com/jhoblitt/yum2yaml
+zk-donations,2015-06-30,compute Zero-K donation stats,https://github.com/jhoblitt/zk-donations
